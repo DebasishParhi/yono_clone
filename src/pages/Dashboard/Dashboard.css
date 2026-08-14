@@ -1,0 +1,91 @@
+.dashboard {
+  background: #f3f3f3;
+  min-height: 100vh;
+}
+
+.dashboard-body {
+  display: flex;
+}
+
+.main-content {
+  flex: 1;
+  padding: 25px;
+}
+
+/* ACCOUNT HEADER */
+.account-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #6a1b9a;
+  color: white;
+  padding: 20px 25px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+}
+
+.account-title h2 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.account-title p {
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Eye Icon */
+.eye-icon {
+  cursor: pointer;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+.eye-icon:hover {
+  color: #d1c4e9;
+}
+
+/* BUTTON */
+.manage-btn {
+  background: white;
+  color: #6a1b9a;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.manage-btn:hover {
+  background: #f3e5f5;
+  transform: scale(1.05);
+}
+
+/* COMING SOON */
+.coming-soon {
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.coming-soon h2 {
+  color: #6a1b9a;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .dashboard-body {
+    flex-direction: column;
+  }
+
+  .account-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+}

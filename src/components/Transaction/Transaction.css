@@ -1,0 +1,267 @@
+/* ===== CONTAINER ===== */
+.transaction-container {
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  color: #222;
+  max-width: 1400px;
+  margin: 0 auto;
+  transition: all 0.3s ease;
+}
+
+/* ===== HEADER ===== */
+.statement-top {
+  border-bottom: 2px solid #003366;
+  padding-bottom: 15px;
+  margin-bottom: 25px;
+}
+
+.statement-top h1 {
+  color: #003366;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.statement-top h2 {
+  color: #444;
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.statement-top p {
+  font-size: 14px;
+  margin: 3px 0;
+  line-height: 1.4;
+}
+
+.download-btn {
+  background-color: #4b0082;
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+}
+
+.download-btn:hover {
+  background-color: #6a1b9a;
+  transform: translateY(-2px);
+}
+
+/* ===== BALANCE SUMMARY ===== */
+.balance-summary {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  margin: 30px 0;
+}
+
+.balance-card {
+  flex: 1 1 22%;
+  background: linear-gradient(135deg, #4b0082, #6a1b9a);
+  color: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.balance-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(75, 0, 130, 0.3);
+}
+
+.balance-card h4 {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.balance-card p {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* ===== TABLE ===== */
+.table-wrapper {
+  overflow-x: auto;
+  border-radius: 8px;
+  background-color: #fff;
+  padding: 10px;
+}
+
+.transaction-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  table-layout: fixed;
+  border: 1px solid #e0e0e0;
+}
+
+.transaction-table th,
+.transaction-table td {
+  padding: 12px 10px;
+  border-bottom: 1px solid #ddd;
+  vertical-align: middle;
+}
+
+.transaction-table th {
+  background-color: #4b0082;
+  color: #fff;
+  font-weight: 600;
+  border-bottom: 2px solid #3a006b;
+  text-align: center;
+}
+
+.transaction-table td {
+  color: #333;
+  word-break: break-word;
+  text-align: center;
+}
+
+/* ✅ Column alignment */
+.transaction-table th:nth-child(3),
+.transaction-table td:nth-child(3) {
+  text-align: left;
+  width: 45%;
+}
+
+.transaction-table th:nth-child(1),
+.transaction-table td:nth-child(1),
+.transaction-table th:nth-child(2),
+.transaction-table td:nth-child(2) {
+  width: 12%;
+}
+
+.transaction-table th:nth-child(4),
+.transaction-table td:nth-child(4),
+.transaction-table th:nth-child(5),
+.transaction-table td:nth-child(5),
+.transaction-table th:nth-child(6),
+.transaction-table td:nth-child(6) {
+  width: 10%;
+  text-align: right;
+}
+
+/* Hover effect */
+.transaction-table tr:hover {
+  background-color: #f0f8ff;
+  transition: background-color 0.2s ease;
+}
+
+/* ===== SBI-STYLE COLORS ===== */
+
+/* Debit transactions (money out) */
+.debit {
+  color: #e60000; /* SBI bright red */
+  font-weight: 600;
+  text-align: right;
+}
+
+/* Credit transactions (money in) */
+.credit {
+  color: #008000; /* SBI green */
+  font-weight: 600;
+  text-align: right;
+}
+
+/* Balance column */
+.balance {
+  font-weight: 600;
+  color: #003366; /* SBI dark blue */
+  text-align: right;
+}
+
+/* Optional: highlight rows by type */
+.transaction-table tr.debit-row {
+  background-color: #fff5f5; /* light red tint */
+}
+
+.transaction-table tr.credit-row {
+  background-color: #f5fff5; /* light green tint */
+}
+
+/* ===== PAGINATION ===== */
+.pagination {
+  margin-top: 25px;
+  text-align: center;
+}
+
+.page-btn {
+  border: 1px solid #003366;
+  background-color: #fff;
+  color: #003366;
+  padding: 6px 12px;
+  margin: 0 3px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.page-btn.active {
+  background-color: #003366;
+  color: #fff;
+}
+
+.page-btn:hover {
+  background-color: #e6f0ff;
+}
+
+.nav-btn {
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  margin: 0 5px;
+}
+
+.nav-btn:hover {
+  background-color: #ddd;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 992px) {
+  .balance-summary {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .balance-card {
+    width: 80%;
+  }
+
+  .transaction-table {
+    font-size: 13px;
+    min-width: 900px;
+  }
+}
+
+@media (max-width: 768px) {
+  .statement-top h1 {
+    font-size: 22px;
+  }
+
+  .statement-top h2 {
+    font-size: 16px;
+  }
+
+  .download-btn {
+    width: 100%;
+  }
+
+  .balance-card {
+    width: 100%;
+  }
+}

@@ -1,0 +1,44 @@
+.analysis-container {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 25px;
+  margin-top: 20px;
+}
+
+.analysis-container h2 {
+  color: #6a1b9a;
+  margin-bottom: 10px;
+}
+
+.analysis-container p {
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.chart-placeholder {
+  background: #f8f8ff;
+  border: 2px dashed #6a1b9a;
+  border-radius: 12px;
+  height: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 25px;
+  font-size: 16px;
+  color: #6a1b9a;
+}
+
+.analysis-summary h3 {
+  color: #6a1b9a;
+  margin-bottom: 10px;
+}
+
+.analysis-summary ul {
+  list-style: disc;
+  padding-left: 20px;
+  color: #333;
+}
+
+.analysis-summary li {
+  margin-bottom: 8px;
+}

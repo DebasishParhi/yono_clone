@@ -1,0 +1,33 @@
+.accounts {
+  padding: 25px;
+  background: #f9f9f9;
+}
+
+.accounts h2 {
+  color: #4b0082;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.account-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+}
+.accounts {
+  padding: 25px;
+  background: #f9f9f9;
+  border-radius: 12px;
+}
+
+.accounts h2 {
+  color: #4b0082;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.account-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+}

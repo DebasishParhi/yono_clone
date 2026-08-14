@@ -1,0 +1,159 @@
+.pdf-page {
+    width: 240mm;
+    min-height: 297mm;
+    background: #fff;
+    padding: 8mm 10mm;
+    font-family: "Times New Roman", serif;
+    color: #000;
+    box-sizing: border-box;
+}
+
+.pdf-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 15px;
+}
+
+.logo {
+    width: 180px;
+    height: auto;
+}
+
+.header-text {
+    flex: 1;
+    text-align: center;
+    color: #2f9d45;
+    font-style: italic;
+    font-size: 22px;
+    font-weight: bold;
+    line-height: 1.4;
+    margin-top: 10px;
+}
+
+.leaf {
+    width: 75px;
+    height: auto;
+}
+
+.top-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 18px 0;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.address-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin: 25px 0;
+}
+
+.address-row p {
+    margin: 0;
+    font-size: 18px;
+    line-height: 1.45;
+}
+
+.important-box {
+    width: 380px;
+    border: 1px solid #444;
+    padding: 12px;
+    font-size: 15px;
+    text-align: center;
+    line-height: 1.45;
+}
+
+.important-box b {
+    display: block;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.statement-title {
+    margin: 28px 0;
+    font-size: 28px;
+    font-weight: bold;
+    text-align: left;
+    line-height: 1.5;
+}
+
+.account-info {
+    margin-bottom: 28px;
+}
+
+.account-info p {
+    margin: 7px 0;
+    font-size: 18px;
+}
+
+.txn-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    font-size: 15px;
+}
+
+.txn-table thead th {
+    background: #d9d9d9;
+    border: 1px solid #444;
+    padding: 8px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.txn-table td {
+    border: 1px solid #555;
+    padding: 7px;
+    vertical-align: top;
+    word-break: break-word;
+}
+
+.txn-table th:nth-child(1),
+.txn-table td:nth-child(1) {
+    width: 11%;
+    text-align: center;
+}
+
+.txn-table th:nth-child(2),
+.txn-table td:nth-child(2) {
+    width: 11%;
+    text-align: center;
+}
+
+.txn-table th:nth-child(3),
+.txn-table td:nth-child(3) {
+    width: 42%;
+}
+
+.txn-table th:nth-child(4),
+.txn-table td:nth-child(4) {
+    width: 12%;
+    text-align: right;
+}
+
+.txn-table th:nth-child(5),
+.txn-table td:nth-child(5) {
+    width: 12%;
+    text-align: right;
+}
+
+.txn-table th:nth-child(6),
+.txn-table td:nth-child(6) {
+    width: 12%;
+    text-align: right;
+}
+
+.txn-table tbody tr {
+    page-break-inside: avoid;
+}
+
+@media print {
+    .pdf-page {
+        width: 240mm;
+        padding: 8mm;
+    }
+}

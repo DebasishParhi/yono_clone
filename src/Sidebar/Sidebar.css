@@ -1,0 +1,108 @@
+.sidebar {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  margin-bottom: 18px;
+  font-size: 14px;
+}
+
+.sidebar-heading {
+  color: #5f259f;
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.current-title {
+  margin-top: 26px;
+}
+
+/* ---------- Account Card ---------- */
+
+.account-box {
+  background: #69269b;
+  color: white;
+  border-radius: 14px;
+  padding: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: .3s;
+  margin-bottom: 18px;
+}
+
+.account-box:hover {
+  background: #581d89;
+}
+
+.account-box.active {
+  box-shadow: 0 5px 16px rgba(106,27,154,.25);
+}
+
+.account-left p {
+  margin: 0;
+  font-size: 15px;
+  opacity: .9;
+}
+
+.account-left h4 {
+  margin-top: 12px;
+  font-size: 22px;
+  letter-spacing: 1px;
+}
+
+.eye-btn {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* ---------- Apply Cards ---------- */
+
+.apply-card {
+  background: #f5f4fb;
+  border-radius: 12px;
+  padding: 20px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  margin-bottom: 16px;
+  transition: .25s;
+  border: 1px solid transparent;
+}
+
+.apply-card:hover {
+  border-color: #69269b;
+  background: #efe9ff;
+}
+
+.apply-card span {
+  color: #5f259f;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 22px;
+}
+
+.arrow-icon {
+  color: #5f259f;
+  font-size: 18px;
+}
+
+/* ---------- No Results ---------- */
+
+.no-results {
+  color: #888;
+  text-align: center;
+  margin-top: 20px;
+}

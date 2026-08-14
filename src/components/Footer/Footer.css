@@ -1,0 +1,56 @@
+.footer {
+  background-color: #333; /* dark gray background */
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 14px;
+  border-top: 3px solid #6a1b9a; /* SBI purple accent */
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 8px;
+}
+
+.footer-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  position: relative;
+}
+
+.footer-links a::after {
+  content: "|";
+  color: #aaa;
+  margin-left: 10px;
+}
+
+.footer-links a:last-child::after {
+  content: "";
+}
+
+.footer-links a:hover {
+  color: #d1c4e9; /* light purple hover */
+}
+
+.footer p {
+  color: #ccc;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .footer-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .footer-links a::after {
+    display: none;
+  }
+}

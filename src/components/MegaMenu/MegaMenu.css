@@ -1,0 +1,62 @@
+.mega-menu-overlay {
+  position: absolute;
+
+  top: 70px;
+  left: 320px;
+
+  z-index: 1000;
+}
+
+.mega-menu {
+  width: 900px;
+
+  background: #f7f4fa;
+
+  border-radius: 0 0 15px 15px;
+
+  padding: 30px;
+
+  display: flex;
+  gap: 40px;
+
+  box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+.mega-column {
+  flex: 1;
+}
+
+.mega-column h3 {
+  color: #222;
+  margin-bottom: 20px;
+}
+
+.mega-item {
+  display: flex;
+  align-items: center;
+
+  gap: 15px;
+
+  padding: 15px 0;
+
+  border-bottom: 1px solid #d9c9e8;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.mega-item:hover {
+  background: #f0e9f7;
+  padding-left: 10px;
+}
+
+.icon {
+  color: #8b3fb4;
+  font-size: 18px;
+}
+
+.mega-item p {
+  color: #333;
+  font-size: 15px;
+}
